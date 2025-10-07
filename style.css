@@ -1,0 +1,49 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Custom Bootstrap Button Color (Teal) */
+.btn-teal {
+    background-color: #63cac3;
+    border-color: #63cac3;
+}
+.btn-teal:hover {
+    background-color: #55b8b1;
+    border-color: #55b8b1;
+}
+
+/* Custom Text Color for Headings */
+.text-dark-blue {
+    color: #1f283e !important;
+}
+
+/* Overriding Bootstrap default button colors to match the design */
+.btn-warning {
+    background-color: #f7941d;
+    border-color: #f7941d;
+}
+.btn-warning:hover {
+    background-color: #e0851a;
+    border-color: #e0851a;
+}
+
+/* Navbar link styling */
+.navbar-nav .nav-link {
+    font-weight: 500;
+    color: #333;
+}
+
+/* Ensure product images in cards don't get too large */
+/* .card .img-fluid {
+    max-height: 150px;
+    width: auto;
+} */
+
+/* Set specific font-weight for brand and buttons */
+.fw-medium {
+    font-weight: 500 !important;
+}
